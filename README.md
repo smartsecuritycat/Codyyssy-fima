@@ -121,3 +121,5 @@ https://www.figma.com/make/IToYIa94YdAgTgVREv62Hr/Refrigerator-Ingredient-Manage
 lapin: "AI를 활용해 앱 프로토타입을 만들어보니 기존 방식보다 훨씬 쉽고 간단하게 개발할 수 있다는 점이 인상 깊었다."
 
 김도형: "Figma를 통해 즉시 프로토타입을 구현하고, 프롬프트를 수정해 가며 원하는 산출물을 완성하는 과정이 재밌었다. AI에게 어떻게 명확하게 명령을 내려야 의도한 결과물을 얻을 수 있는지 깊이 이해하게 되었다."
+<img width="638" height="638" alt="image" src="https://github.com/user-attachments/assets/0dce501f-f279-408d-9982-af5ea7a8a736" />
+
